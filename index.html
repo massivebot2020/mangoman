@@ -3,54 +3,121 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MangoMan AI Labs</title>
-<meta name="description" content="Small, useful apps made in Kerala: Unpackd and Kerala Beetle Race.">
-<link rel="stylesheet" href="style.css">
+<title>MangoMan AI Labs · Small, useful apps, made in Kerala</title>
+<meta name="description" content="MangoMan AI Labs is an independent app studio in Kerala. Meet Unpackd, the food label scanner that shows what's really inside, and Kerala Beetle Race.">
+<meta property="og:title" content="MangoMan AI Labs">
+<meta property="og:description" content="Small, useful apps, made in Kerala.">
+<meta property="og:image" content="assets/unpackd-banner.png">
+<meta name="theme-color" content="#fdf8ee">
+<link rel="icon" href="assets/mangoman-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="./"><span class="dot"></span>MangoMan AI Labs</a>
-  <nav class="site"><a href="#apps">Apps</a><a href="#contact">Contact</a></nav>
+  <a class="brand" href="./"><span class="dot" aria-hidden="true"></span>MangoMan<span class="labs"> AI Labs</span></a>
+  <nav class="site"><a href="#apps">Apps</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </div></header>
 
-<main class="wrap">
-  <div class="hero">
-    <h1>Small, useful apps, made in Kerala.</h1>
-    <p>MangoMan AI Labs is the independent studio of Santosh Roy. We make simple apps that help with everyday choices, and the odd game.</p>
+<main>
+  <div class="home-hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">🌴 Independent studio · Thiruvananthapuram, Kerala</span>
+        <h1>Small, useful apps, <span class="accent">made in Kerala.</span></h1>
+        <p class="lead">We make simple apps that help with everyday choices, like knowing what's really inside the food you buy, and the odd game for fun.</p>
+        <div class="cta">
+          <a class="btn primary" href="#unpackd">Meet Unpackd</a>
+          <a class="btn ghost" href="#apps">All apps</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="mark"></div>
+        <a class="chip c1" href="unpackd/" tabindex="-1"><img src="assets/unpackd-icon.svg" alt=""><span>Unpackd<small>Food label scanner</small></span></a>
+        <a class="chip c2" href="#apps" tabindex="-1"><img src="assets/kerala-beetle-race-icon.png" alt=""><span>Beetle Race<small>Coming soon</small></span></a>
+      </div>
+    </div>
   </div>
 
-  <section id="apps">
-    <h2>Apps</h2>
-    <div class="apps">
-      <article class="app">
-        <div class="top">
-          <img class="icon" src="assets/unpackd-icon.svg" alt="">
-          <div><h3>Unpackd</h3><span class="tag">Testing on Android</span></div>
+  <section class="band alt" id="unpackd">
+    <div class="wrap feature">
+      <div>
+        <p class="kicker">Our first app</p>
+        <div class="app-head"><img src="assets/unpackd-icon.svg" alt="Unpackd logo"><div><h3>Unpackd</h3><span class="tag green">Testing on Android</span></div></div>
+        <p class="tagline">See what's really inside.</p>
+        <p class="muted" style="margin:0 0 22px">Scan a food packet's barcode, or photograph its ingredients list. Unpackd grades it from A (whole food) to E (ultra-processed) and explains it in plain language.</p>
+        <ul class="ticks">
+          <li><strong>Made for you.</strong> Vegetarian, sugar, salt, colours, maida or allergens: what matters to you is shown first.</li>
+          <li><strong>Knows Indian packets.</strong> INS numbers, maida and the green veg mark. If the pack says veg, Unpackd goes by the pack.</li>
+          <li><strong>Private by default.</strong> No account needed and photos aren't kept. Sign in only if you want your scans on a new phone.</li>
+        </ul>
+        <div class="cta">
+          <a class="btn leaf" href="unpackd/">Explore Unpackd</a>
+          <a class="btn ghost" href="mailto:dr.santosh.r@gmail.com?subject=Unpackd%20testing">Join the test</a>
         </div>
-        <p>See what's really inside. Scan a food packet's barcode or photograph its label, and get a grade from A (whole food) to E (ultra-processed), with what matters to you, like vegetarian, sugar, salt or allergens, pointed out first.</p>
-        <div class="links"><a href="unpackd/">About Unpackd</a><a href="unpackd/privacy.html">Privacy policy</a></div>
-      </article>
-
-      <article class="app">
-        <div class="top">
-          <img class="icon" src="assets/kerala-beetle-race-icon.png" alt="">
-          <div><h3>Kerala Beetle Race</h3><span class="tag">Coming soon</span></div>
-        </div>
-        <p>Race ten real beetles from Kerala up a calm garden path. Each beetle is a real species with its own power, from the fast Cosmodela tiger beetle to the giant Elephant Dung Beetle.</p>
-      </article>
+      </div>
+      <div class="phones" aria-label="Unpackd screenshots">
+        <div class="phone p1"><img src="assets/unpackd-home.webp" alt="Unpackd home screen with Scan barcode and Photograph the label buttons" loading="lazy" width="540" height="1100"></div>
+        <div class="phone p2"><img src="assets/unpackd-result.webp" alt="Unpackd result for Parle-G: grade D, highly processed" loading="lazy" width="540" height="1100"></div>
+        <div class="phone p3"><img src="assets/unpackd-prefs.webp" alt="Unpackd preferences: vegetarian, salt, sugar and allergens" loading="lazy" width="540" height="1100"></div>
+      </div>
     </div>
   </section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Questions, feedback or support for any of our apps: <a href="mailto:dr.santosh.r@gmail.com">dr.santosh.r@gmail.com</a></p>
-    <p class="muted">MangoMan AI Labs · Thiruvananthapuram, Kerala, India</p>
+  <section class="band" id="apps">
+    <div class="wrap">
+      <p class="kicker">Apps</p>
+      <h2>Everything we make</h2>
+      <p class="section-lead">Each app does one thing well, respects your privacy, and costs nothing to try.</p>
+      <div class="apps">
+        <article class="app">
+          <div class="top">
+            <img class="icon" src="assets/unpackd-icon.svg" alt="">
+            <div><h3>Unpackd</h3><span class="tag green">Testing on Android</span></div>
+          </div>
+          <p>Scan a food packet's barcode or photograph its label, and get a grade from A to E, with what matters to you pointed out first.</p>
+          <div class="links"><a href="unpackd/">About Unpackd</a><a href="unpackd/privacy.html">Privacy policy</a></div>
+        </article>
+        <article class="app">
+          <div class="top">
+            <img class="icon" src="assets/kerala-beetle-race-icon.png" alt="">
+            <div><h3>Kerala Beetle Race</h3><span class="tag">Coming soon</span></div>
+          </div>
+          <p>Race ten real beetles from Kerala up a calm garden path. Each is a real species with its own power, from the fast Cosmodela tiger beetle to the giant Elephant Dung Beetle.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="about">
+    <div class="wrap">
+      <p class="kicker">About</p>
+      <h2>A tiny studio with simple rules</h2>
+      <p class="section-lead">MangoMan AI Labs is the independent studio of Santosh Roy, building from Thiruvananthapuram. We use AI where it genuinely helps, and keep everything else simple.</p>
+      <div class="values">
+        <div class="value"><div class="ico">🥭</div><h3>Small and useful</h3><p>Apps that solve one everyday problem well, without clutter, ads or dark patterns.</p></div>
+        <div class="value"><div class="ico">🔒</div><h3>Private by default</h3><p>We collect as little as possible, never sell data, and explain everything in plain language.</p></div>
+        <div class="value"><div class="ico">🌿</div><h3>Made in Kerala</h3><p>Built for how people in India really live, shop and eat, with care for local detail.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="contact">
+    <div class="wrap">
+      <div class="contact-card">
+        <div>
+          <h2>Say hello</h2>
+          <p>Questions, feedback, or want to test our apps? We read every email.</p>
+        </div>
+        <a class="btn" href="mailto:dr.santosh.r@gmail.com">dr.santosh.r@gmail.com</a>
+      </div>
+    </div>
   </section>
 </main>
 
-<footer class="site"><div class="wrap">
-  <span>© 2026 MangoMan AI Labs</span>
-  <span><a href="unpackd/privacy.html">Unpackd privacy policy</a></span>
+<footer class="site" style="margin-top:0"><div class="wrap">
+  <span>© 2026 MangoMan AI Labs · Thiruvananthapuram, Kerala, India</span>
+  <span><a href="unpackd/">Unpackd</a> · <a href="unpackd/privacy.html">Privacy policy</a> · <a href="unpackd/delete-data.html">Delete your data</a></span>
 </div></footer>
 </body>
 </html>
