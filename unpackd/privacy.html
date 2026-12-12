@@ -17,10 +17,10 @@
 <main class="wrap prose">
   <div class="hero" style="padding-bottom:10px">
     <h1 style="font-size:36px">Unpackd privacy policy</h1>
-    <p class="muted" style="font-size:16px">Last updated: 11 December 2026</p>
+    <p class="muted" style="font-size:16px">Last updated: 12 December 2026</p>
   </div>
 
-  <div class="note"><strong>In short:</strong> label photos are sent to our server and to Anthropic to work out the grade, and we don't keep them. You can use the app without an account. If you choose to sign in with Google, your scans and preferences are kept in your account until you delete it. No ads, no tracking, and we never sell data.</div>
+  <div class="note"><strong>In short:</strong> label photos are sent to our server and to Anthropic to work out the grade, and we don't keep them. You can use the app without an account. If you choose to sign in with Google, your scans and preferences are kept in your account until you delete it. If the app crashes, a technical crash report is sent so we can fix it. No ads, no tracking, and we never sell data.</div>
 
   <p>Unpackd (formerly called LabelGrade) is an app that grades packaged food from A to E for how processed it is. It is made by MangoMan AI Labs ("we"). This policy explains what the app collects and why.</p>
 
@@ -65,11 +65,20 @@
   <h2>Results on your phone</h2>
   <p>The app keeps your last 200 results (product name, grade and breakdown) on your phone so you can look back at them. Without an account they aren't sent anywhere else. You can clear them in the app.</p>
 
+  <h2>Crash reports</h2>
+  <p>If the app crashes or hits an error, it sends a crash report through Google's Firebase Crashlytics so we can find and fix the problem. A report contains technical details only: what went wrong and where in the app, the app version, the phone model and system version, and a random ID for this installation of the app. It doesn't include your photos, scans, preferences, name or email. Crashlytics keeps reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>.</p>
+
+  <h2>Checking that requests come from the real app</h2>
+  <p>To stop other programs from misusing our server, the app uses Firebase App Check. Your phone asks Google Play Integrity (Android) or Apple's App Attest (iPhone) to confirm that the request comes from the genuine Unpackd app on a real device, and sends our server a short-lived token saying so. This doesn't identify you and isn't used for anything else.</p>
+
   <h2>Server logs</h2>
   <p>Our server runs on Google Cloud in India (Mumbai). Like most web servers, it keeps technical logs of requests, including IP addresses and times, to keep the service running and prevent abuse. Google Cloud keeps these logs for about 30 days.</p>
 
   <h2>Who we share data with</h2>
-  <p>Only the service providers needed to run the app: Anthropic (reading labels), Google Cloud and Firebase (hosting, database and sign-in), and Open Food Facts (product lookups by barcode number, and products you choose to share). We don't sell data, show ads, or use analytics or advertising trackers.</p>
+  <p>Only the service providers needed to run the app: Anthropic (reading labels), Google Cloud and Firebase (hosting, database, sign-in, crash reports and app checks), Apple (app checks on iPhone), and Open Food Facts (product lookups by barcode number, and products you choose to share). We don't sell data, show ads, or use analytics or advertising trackers.</p>
+
+  <h2>Grades are a guide</h2>
+  <p>Grades are worked out automatically by AI from what the label says, and can be wrong if the photo is unclear or the label is incomplete. They are general information about how processed a food is, not medical, dietary or allergy advice. If you have an allergy or a health condition, always check the label yourself and follow your doctor's advice.</p>
 
   <h2>Children</h2>
   <p>Unpackd is not aimed at children under 13 and doesn't knowingly collect their information.</p>
