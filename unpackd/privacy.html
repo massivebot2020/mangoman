@@ -17,27 +17,27 @@
 <main class="wrap prose">
   <div class="hero" style="padding-bottom:10px">
     <h1 style="font-size:36px">Unpackd privacy policy</h1>
-    <p class="muted" style="font-size:16px">Last updated: 12 December 2026</p>
+    <p class="muted" style="font-size:16px">Last updated: 20 December 2026</p>
   </div>
 
-  <div class="note"><strong>In short:</strong> label photos are sent to our server and to Anthropic to work out the grade, and we don't keep them. You can use the app without an account. If you choose to sign in with Google, your scans and preferences are kept in your account until you delete it. If the app crashes, a technical crash report is sent so we can fix it. No ads, no tracking, and we never sell data.</div>
+  <div class="note"><strong>In short:</strong> label photos are sent to our server and to Google's Gemini AI to work out the grade, and we don't keep them. You can use the app without an account. If you choose to sign in with Google or Apple, your scan history and preferences are kept in your account until you delete it. Your photos are shared with Open Food Facts only if you tap yes when the app asks. No ads, no tracking, and we never sell data.</div>
 
   <p>Unpackd (formerly called LabelGrade) is an app that grades packaged food from A to E for how processed it is. It is made by MangoMan AI Labs ("we"). This policy explains what the app collects and why.</p>
 
   <h2>Label photos</h2>
-  <p>When you photograph a label, the app sends the photo (or two photos, if you add the nutrition table) to our server. The server sends them to Anthropic, whose Claude AI model reads the label and returns the grade, and sends the result back to your phone.</p>
+  <p>When you photograph a label, the app sends the photo (or two photos, if you add the nutrition table) to our server. The server sends them to Google's Gemini API, an AI model that reads the label and returns the grade, and sends the result back to your phone.</p>
   <ul>
     <li>We don't save your photos. They are used only to grade that scan, unless you choose to share them with Open Food Facts (see below).</li>
-    <li>Anthropic processes them on our behalf under its commercial terms. It does not use them to train its models, and may keep them for a limited time for safety and abuse monitoring. See <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>.</li>
+    <li>Google processes them on our behalf under the paid <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>. Google doesn't use them to improve its products or train its models, and keeps them only for a limited time to detect abuse. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
     <li>Please photograph only the packet label, not people or personal documents.</li>
   </ul>
 
   <h2>Barcodes and product grades</h2>
   <p>When you scan or type a barcode, the app sends the barcode number to our server. Our server looks the product up in <a href="https://world.openfoodfacts.org/">Open Food Facts</a>, an open food database; Open Food Facts sees a request from our server, not from your phone.</p>
-  <p>We keep a shared record of each graded product: its barcode, name and the grade and breakdown, so the next person who scans it gets the answer straight away. This record is about the product only. It doesn't say who scanned it.</p>
+  <p>When a product has a barcode, we keep a shared record of it: its barcode, name, ingredients, nutrition, and the grade and breakdown, whether the grade came from Open Food Facts or from a label photo. The next person who scans it then gets the answer straight away. This record is about the product only. It doesn't say who scanned it, and it never includes your photos.</p>
 
   <h2>Sharing with Open Food Facts (only if you say yes)</h2>
-  <p>If you photograph a product that Open Food Facts doesn't know yet, the app may ask whether you'd like to add it. Only if you tap yes, our server uploads your label photos and the product name, ingredients and nutrition read from them to Open Food Facts, under our app's account, not yours.</p>
+  <p>If you photograph a product that Open Food Facts doesn't know yet, the app may ask whether you'd like to add it. Only if you tap yes, our server uploads your label photos and the product name, ingredients and nutrition read from them to Open Food Facts, under our app's account, not yours. Nothing about you, such as your name, account or device ID, is sent with them.</p>
   <p>Open Food Facts is public: anything added there can be seen, copied and reused by anyone under open licences (the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database Licence</a> for data and Creative Commons Attribution-ShareAlike for photos), and it can't easily be taken back. If you tap no, nothing is shared.</p>
 
   <h2>Camera and photo access</h2>
@@ -46,28 +46,25 @@
   <h2>Your preferences</h2>
   <p>You can tell the app what matters to you, such as vegetarian, sugar, salt or allergens like milk or peanut. These choices are kept on your phone and used to decide what each result shows first. If you sign in, they're also kept in your account, so they come back on a new phone. They are never used for anything else.</p>
 
-  <h2>Optional account (Google sign-in)</h2>
-  <p>You don't need an account. If you sign in with Google:</p>
+  <h2>Optional account (Google or Apple sign-in)</h2>
+  <p>You don't need an account. If you sign in with Google (or, on iPhone, with Apple):</p>
   <ul>
-    <li>Sign-in is handled by Google's Firebase Authentication. Firebase keeps your Google account's name, email address and profile picture link, and gives the app an account ID. See <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>.</li>
-    <li>Our database keeps only that account ID, your preferences and your scan history (up to your last 200 results: product name, grade, breakdown and date). It doesn't store your name or email.</li>
+    <li>Sign-in is handled by Google's Firebase Authentication. Firebase keeps the name, email address and (for Google) profile picture link that your Google or Apple account shares, and gives the app an account ID. If you choose Apple's "Hide My Email", Firebase gets only Apple's relay address. See <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>.</li>
+    <li>Our database keeps only that account ID, your preferences and your scan history: up to your last 200 results, each with the product name, the ingredients and nutrition read from the label, the grade and breakdown, and the date. When you first sign in, the results already on your phone are added to your account. It doesn't store your name, email or photos.</li>
     <li>This is kept until you delete the account. You can delete it at any time in the app (Preferences, then Delete account), which permanently removes your scans, preferences and sign-in record. Signing out keeps the account but removes the history from that phone.</li>
   </ul>
 
   <h2>Scan counts</h2>
-  <p>Free use is limited to a number of label photos a week. To count them, the app creates a random ID on your phone. It isn't linked to your name, phone number or Google account. For each scan we store:</p>
+  <p>Free use is limited to a number of label photos a week. To count them, the app creates a random ID on your phone. It isn't linked to your name or phone number. If you're signed in, scans are counted against your account ID instead, so your limit follows you to a new phone. For each scan we store:</p>
   <ul>
-    <li>the random ID and how many scans it has used this week</li>
+    <li>the random ID (or account ID) and how many scans it has used this week</li>
     <li>the date and time, the kind of scan (photo or barcode), the grade given, and the processing cost</li>
   </ul>
-  <p>These scan records are deleted automatically after 90 days.</p>
+  <p>These records don't include the product, the photo or what was read from it. We use them to keep the service running, track its costs and spot misuse.</p>
   <p>Uninstalling the app or clearing its data removes the ID from your phone.</p>
 
   <h2>Results on your phone</h2>
-  <p>The app keeps your last 200 results (product name, grade and breakdown) on your phone so you can look back at them. Without an account they aren't sent anywhere else. You can clear them in the app.</p>
-
-  <h2>Crash reports</h2>
-  <p>If the app crashes or hits an error, it sends a crash report through Google's Firebase Crashlytics so we can find and fix the problem. A report contains technical details only: what went wrong and where in the app, the app version, the phone model and system version, and a random ID for this installation of the app. It doesn't include your photos, scans, preferences, name or email. Crashlytics keeps reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>.</p>
+  <p>The app keeps your last 200 results (product name, ingredients, grade and breakdown) on your phone so you can look back at them. Without an account they aren't sent anywhere else. You can clear them in the app.</p>
 
   <h2>Checking that requests come from the real app</h2>
   <p>To stop other programs from misusing our server, the app uses Firebase App Check. Your phone asks Google Play Integrity (Android) or Apple's App Attest (iPhone) to confirm that the request comes from the genuine Unpackd app on a real device, and sends our server a short-lived token saying so. This doesn't identify you and isn't used for anything else.</p>
@@ -76,7 +73,7 @@
   <p>Our server runs on Google Cloud in India (Mumbai). Like most web servers, it keeps technical logs of requests, including IP addresses and times, to keep the service running and prevent abuse. Google Cloud keeps these logs for about 30 days.</p>
 
   <h2>Who we share data with</h2>
-  <p>Only the service providers needed to run the app: Anthropic (reading labels), Google Cloud and Firebase (hosting, database, sign-in, crash reports and app checks), Apple (app checks on iPhone), and Open Food Facts (product lookups by barcode number, and products you choose to share). We don't sell data, show ads, or use analytics or advertising trackers.</p>
+  <p>Only the service providers needed to run the app: Google (the Gemini API for reading labels, Google Cloud and Firebase for hosting, database, sign-in and app checks, and the on-phone barcode scanner), Apple (Sign in with Apple and app checks on iPhone), and Open Food Facts (product lookups by barcode number, and products you choose to share). We don't sell data, show ads, or use analytics or advertising trackers.</p>
 
   <h2>Grades are a guide</h2>
   <p>Grades are worked out automatically by AI from what the label says, and can be wrong if the photo is unclear or the label is incomplete. They are general information about how processed a food is, not medical, dietary or allergy advice. If you have an allergy or a health condition, always check the label yourself and follow your doctor's advice.</p>
